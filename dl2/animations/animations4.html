@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="de">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>CSS Animations Demo</title>
+        <style>
+            body {
+                margin: 0;
+                padding: 20px;
+                font-family: Arial, sans-serif;
+                background: linear-gradient(to bottom, #0f2027, #203a43, #2c5364);
+                color: white;
+                min-height: 100vh;
+            }
+
+            h1 {
+                text-align: center;
+                margin-bottom: 40px;
+            }
+
+            .container {
+                max-width: 1200px;
+                margin: 0 auto;
+            }
+
+            .demo-section {
+                background: rgba(255, 255, 255, 0.1);
+                backdrop-filter: blur(10px);
+                padding: 30px;
+                border-radius: 15px;
+                margin-bottom: 30px;
+                border: 1px solid rgba(255, 255, 255, 0.2);
+            }
+
+            .demo-section h2 {
+                margin-top: 0;
+                color: #ffd700;
+            }
+
+            .info-box {
+                background: rgba(255, 243, 205, 0.2);
+                border-left: 5px solid #ffc107;
+                padding: 15px;
+                margin: 20px 0;
+                border-radius: 5px;
+            }
+
+            code {
+                background: rgba(0, 0, 0, 0.3);
+                padding: 3px 8px;
+                border-radius: 3px;
+                font-family: monospace;
+                color: #ffd700;
+            }
+
+            .syntax-box {
+                background: rgba(0, 0, 0, 0.3);
+                padding: 20px;
+                border-radius: 8px;
+                margin: 20px 0;
+                font-family: monospace;
+                border: 1px solid rgba(255, 255, 255, 0.2);
+            }
+
+
+            /* ========== BEISPIEL 4: Rotierende Schneeflocke ========== */
+            .rotating-snowflake {
+                text-align: center;
+                font-size: 5em;
+                animation: rotate 4s linear infinite;
+            }
+
+            @keyframes rotate {
+                from {
+                    transform: rotate(0deg);
+                }
+
+                to {
+                    transform: rotate(360deg);
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="container">
+            <h1>🎄 CSS Animations mit @keyframes 🎄</h1>
+
+            <div class="demo-section">
+                <h2>Beispiel 4: Rotierende Schneeflocke</h2>
+                <div class="rotating-snowflake">❄️</div>
+                <div class="info-box">
+                    <strong>Rotation:</strong> Von 0deg zu 360deg<br>
+                    <code>animation: rotate 4s linear infinite</code>
+                </div>
+            </div>
+
+
+        </div>
+    </body>
+
+</html>

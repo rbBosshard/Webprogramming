@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="de">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Transitions Demo</title>
+        <style>
+            body {
+                margin: 0;
+                padding: 10px;
+                font-family: Arial, sans-serif;
+            }
+
+            .container {
+                max-width: 1200px;
+                margin: 0 auto;
+            }
+
+            .demo-section {
+                background: white;
+                padding: 20px;
+                border-radius: 15px;
+                margin-bottom: 30px;
+                box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+            }
+
+
+            .info-box {
+                background: #fff3cd;
+                border-left: 5px solid #ffc107;
+                padding: 15px;
+                margin: 20px 0;
+                border-radius: 5px;
+            }
+
+            code {
+                background: #f8f9fa;
+                padding: 2px 6px;
+                border-radius: 3px;
+                font-family: monospace;
+                color: #e83e8c;
+                font-size: 1.4em;
+
+            }
+
+            /* Beispiel 4: Bild-Zoom */
+            .image-container {
+                overflow: hidden;
+                border-radius: 10px;
+                width: 300px;
+                height: 200px;
+                margin: 0 auto;
+            }
+
+            .zoom-image {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                transition: transform 0.5s ease;
+            }
+
+            .image-container:hover .zoom-image {
+                transform: scale(1.2);
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="container">
+            <h1>✨ CSS Transitions - Hover-Effekte ✨</h1>
+
+            <div class="demo-section">
+                <h2>🎯 Was sind Transitions?</h2>
+                <p>Transitions erlauben sanfte Übergänge zwischen CSS-Zuständen, z.B. beim Hovern über ein Element.</p>
+                <div class="info-box">
+                    <strong>Grundsyntax:</strong><br>
+                    <code>transition: eigenschaft dauer timing-funktion;</code><br>
+                    <code>transition: all 0.3s ease;</code>
+                </div>
+            </div>
+
+            <div class="demo-section">
+                <h2>Beispiel 4: Bild-Zoom</h2>
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=600" alt="Winter"
+                        class="zoom-image">
+                </div>
+                <div class="info-box">
+                    <strong>Code:</strong><br>
+                    <code>transition: transform 0.5s ease;</code><br>
+                    <code>transform: scale(1.2);</code><br>
+                    Container hat <code>overflow: hidden</code>
+                </div>
+            </div>
+        </div>
+    </body>
+
+</html>

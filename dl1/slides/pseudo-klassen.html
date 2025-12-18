@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="de">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Pseudo-Klassen - Interaktive Stile</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                padding: 20px;
+                line-height: 1.6;
+                max-width: 1000px;
+                margin: 0 auto;
+            }
+
+            .hover-box {
+                background-color: lightblue;
+                padding: 20px;
+                margin: 10px 0;
+                transition: all 0.3s;
+            }
+
+            .hover-box:hover {
+                background-color: darkblue;
+                color: white;
+                transform: scale(1.05);
+            }
+
+            input {
+                padding: 8px;
+                border: 2px solid #ccc;
+                border-radius: 4px;
+                outline: none;
+            }
+
+            input:focus {
+                border: 2px solid blue;
+            }
+
+
+            .liste li:first-child {
+                color: green;
+                font-weight: bold;
+            }
+
+            .liste li:last-child {
+                color: red;
+                font-weight: bold;
+            }
+
+            tr:nth-child(even) {
+                background-color: #c0ffc0;
+            }
+
+
+            /* AUFGABE: Erstelle einen Stil für .mein-button der:
+           - beim Hover die Hintergrundfarbe zu grün ändert
+           - beim Hover den Text weiß macht */
+            .mein-button {
+                background-color: lightgray;
+                padding: 10px 20px;
+                display: inline-block;
+                cursor: pointer;
+                margin: 10px 0;
+            }
+
+            /* Code hier */
+        </style>
+    </head>
+
+    <body>
+        <h1>Pseudo-Klassen - Magische Interaktionen!</h1>
+
+        <div class="hover-box">
+            Fahre mit der Maus über mich! 🎨
+        </div>
+
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Klicke hier…">
+
+        <h2>First & Last Child</h2>
+        <ul class="liste">
+            <li>Erstes Element (grün)</li>
+            <li>Mittleres Element</li>
+            <li>Mittleres Element</li>
+            <li>Letztes Element (rot)</li>
+        </ul>
+
+        <h2>nth Child </h2>
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Alter</th>
+            </tr>
+            <tr>
+                <td>Anna</td>
+                <td>22</td>
+            </tr>
+            <tr>
+                <td>Ben</td>
+                <td>19</td>
+            </tr>
+            <tr>
+                <td>Clara</td>
+                <td>24</td>
+            </tr>
+            <tr>
+                <td>Dani</td>
+                <td>20</td>
+            </tr>
+        </table>
+
+
+        <h2>Aufgabe</h2>
+        <div class="mein-button">Hover über mich!</div>
+
+    </body>
+
+</html>

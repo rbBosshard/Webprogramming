@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="de">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Flexbox Demo</title>
+        <style>
+            body {
+                margin: 0;
+                padding: 20px;
+                font-family: Arial, sans-serif;
+                background-color: #f5f5f5;
+            }
+
+            h1 {
+                text-align: center;
+                color: #333;
+            }
+
+            .info-box {
+                background: #fff3cd;
+                border: 2px solid #ffc107;
+                padding: 10px 20px;
+                border-radius: 4px;
+                margin-bottom: 60px;
+            }
+
+            code {
+                background: #e9ecef;
+                padding: 2px 6px;
+                border-radius: 3px;
+                font-family: monospace;
+                font-size: 1.4em;
+            }
+
+            /* Beispiel 4: Wrap - Umbruch bei kleinem Bildschirm */
+            .demo4 {
+                display: flex;
+                flex-wrap: wrap;
+                /* Umbruch erlauben */
+                gap: 15px;
+                margin-bottom: 40px;
+            }
+
+            .gift-box {
+                background: rgba(4, 238, 247, 0.4);
+                color: white;
+                padding: 30px;
+                border-radius: 10px;
+                flex: 1 1 200px;
+                /* Min-Breite 200px, dann Umbruch */
+                text-align: center;
+                font-size: 2em;
+            }
+        </style>
+    </head>
+
+    <body>
+        <h1> Flexbox Layouts </h1>
+
+        <div class="info-box">
+            <h2>Was ist Flexbox?</h2>
+            <p>Flexbox ist ein modernes CSS-Layout-Modell, das es einfach macht, Elemente in einer Reihe oder Spalte
+                anzuordnen.</p>
+            <p><strong>Hauptkonzept:</strong> <code>display: flex</code> auf dem Container aktiviert Flexbox für alle
+                direkten Kinder.</p>
+        </div>
+
+        <h2>Beispiel 4: Responsive Wrap</h2>
+        <div class="demo4">
+            <div class="gift-box">🎁</div>
+            <div class="gift-box">🎀</div>
+            <div class="gift-box">🎅</div>
+            <div class="gift-box">⛄</div>
+        </div>
+
+        <div class="info-box">
+            <p><strong>Responsive Layout:</strong></p>
+            <ul>
+                <li><code>flex-wrap: wrap</code> - Items umbrechen bei zu wenig Platz</li>
+                <li><code>flex: 1 1 200px</code> - Mindestbreite 200px, dann Umbruch</li>
+            </ul>
+        </div>
+    </body>
+
+</html>

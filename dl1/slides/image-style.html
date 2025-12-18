@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <style>
+            /* Allgemeines Bild-Styling */
+            .styled-img {
+                width: 100%;
+                max-width: 600px;
+                height: auto;
+
+                display: block;
+                margin: 20px auto;
+
+                border-radius: 10px;
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            }
+
+            /* Object-Fit Beispiele */
+            .fit-box {
+                width: 300px;
+                height: 200px;
+                margin: 20px auto;
+                border: 2px solid #ccc;
+                overflow: hidden;
+            }
+
+            .cover {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                /* Füllt, schneidet ab */
+            }
+
+            .contain {
+                width: 100%;
+                height: 100%;
+                object-fit: contain;
+                /* Ganzes Bild sichtbar */
+                background: #eee;
+            }
+        </style>
+
+    </head>
+
+    <body>
+
+        <h2>Gestyltes Bild</h2>
+        <img src="bild.jpg" alt="Beispiel" class="styled-img">
+
+        <!-- <h2>Object-Fit: cover</h2>
+        <div class="fit-box">
+            <img src="bild.jpg" class="cover" alt="Cover Beispiel">
+        </div> -->
+
+        <!-- <h2>Object-Fit: contain</h2>
+        <div class="fit-box">
+            <img src="bild.jpg" class="contain" alt="Contain Beispiel">
+        </div> -->
+
+    </body>
+
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="de">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            /* Die Textfarbe im <p>-Tag kann mehrmals definiert sein. */
+            /* Welche CSS-Regel gewinnt? */
+            p {
+                color: black;
+            }
+
+            .container p {
+                color: blue;
+            }
+
+            #main p {
+                color: red;
+            }
+
+            div.container p {
+                color: green !important;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div id='main' class='container'>
+            <p style="color: yellow">Welche Farbe habe ich?</p>
+        </div>
+    </body>
+
+</html>

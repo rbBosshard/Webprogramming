@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="de">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Background-Image Demo</title>
+        <style>
+            body {
+                margin: 0;
+                padding: 0;
+                font-family: Arial, sans-serif;
+            }
+
+            h1 {
+                color: white;
+                font-size: 3em;
+                text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+                margin: 0;
+            }
+
+            .info {
+                padding: 20px;
+                background-color: #f0f0f0;
+                margin: 20px;
+                border-radius: 8px;
+            }
+
+            .info h2 {
+                margin-top: 0;
+                color: #333;
+            }
+
+            .info code {
+                background-color: #e0e0e0;
+                padding: 2px 6px;
+                border-radius: 3px;
+                font-family: monospace;
+            }
+
+
+            /* Beispiel 1: Einfaches Hintergrundbild */
+            .demo1 {
+                height: 300px;
+                background-image: url('winter.jpg');
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+
+            /* Beispiel 2: Gradient-Overlay */
+            .demo2 {
+                height: 300px;
+                background-image:
+                    linear-gradient(to bottom, rgba(0, 50, 100, 0.7), rgba(255, 255, 255, 0.3)),
+                    url('winter.jpg');
+                background-size: cover;
+                background-position: center;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="demo1">
+            <h1>Frohe Weihnachten! 🎁</h1>
+        </div>
+
+        <div class="info">
+            <h2>Beispiel 1: Einfaches Hintergrundbild</h2>
+            <p><strong>Wichtige CSS-Eigenschaften:</strong></p>
+            <ul>
+                <li><code>background-image: url('winter.jpg')</code> - Bild
+                    einbinden</li>
+                <li><code>background-size: cover</code> - Bild füllt gesamten Bereich</li>
+                <li><code>background-position: center</code> - Bild zentrieren</li>
+                <li><code>text-shadow</code> - Text besser lesbar machen</li>
+            </ul>
+        </div>
+
+        <div class="demo2">
+            <h1>Verschneite Grüsse <br>aus den Bergen</h1>
+        </div>
+
+        <div class="info">
+            <h2>Beispiel 2: Gradient-Overlay</h2>
+            <p><strong>Mehrere Backgrounds kombinieren:</strong></p>
+            <ul>
+                <li><code>linear-gradient()</code> zuerst, dann <code>url()</code></li>
+                <li>Gradient von oben nach unten für schönen Effekt</li>
+            </ul>
+        </div>
+    </body>
+
+</html>

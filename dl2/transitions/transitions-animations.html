@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transitions & Animations</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        /* TRANSITION - sanfte Übergänge */
+        .transition-box {
+            width: 200px;
+            height: 100px;
+            background-color: #3498db;
+            margin: 20px;
+            transition: all 0.5s ease;
+        }
+
+        .transition-box:hover {
+            width: 300px;
+            background-color: #e74c3c;
+            border-radius: 50px;
+        }
+
+        /* Verschiedene Transition-Timings */
+        .slow {
+            transition: all 2s linear;
+        }
+
+        .fast {
+            transition: all 0.1s ease-in-out;
+        }
+
+        /* ANIMATION - Keyframes */
+        .animation-box {
+            width: 100px;
+            height: 100px;
+            background-color: #2ecc71;
+            margin: 20px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-50px); }
+            100% { transform: translateY(0); }
+        }
+
+        /* Rotation Animation */
+        .rotate {
+            width: 100px;
+            height: 100px;
+            background-color: #f39c12;
+            margin: 20px;
+            animation: spin 3s linear infinite;
+        }
+
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        /* FEHLER! Diese Animation funktioniert nicht - warum? */
+        .fehler-box {
+            width: 100px;
+            height: 100px;
+            background-color: purple;
+            margin: 20px;
+            animation: grow 2s infinit;  /* <-- FEHLER! */
+        }
+
+        @keyframes grow {
+            from { transform: scale(1); }
+            to { transform: scale(1.5); }
+        }
+
+        /* AUFGABE: Erstelle eine Animation "pulse" die:
+           - von opacity 1 zu 0.3 wechselt
+           - 1.5s dauert
+           - sich unendlich wiederholt */
+        .meine-animation {
+            width: 100px;
+            height: 100px;
+            background-color: #e91e63;
+            margin: 20px;
+            /* Dein Code hier */
+        }
+
+        @keyframes pulse {
+            /* Dein Code hier */
+        }
+
+        /* Komplexe Animation */
+        .rainbow {
+            width: 200px;
+            height: 50px;
+            margin: 20px;
+            animation: rainbow 5s linear infinite;
+        }
+
+        @keyframes rainbow {
+            0% { background-color: red; }
+            17% { background-color: orange; }
+            33% { background-color: yellow; }
+            50% { background-color: green; }
+            67% { background-color: blue; }
+            83% { background-color: indigo; }
+            100% { background-color: violet; }
+        }
+
+        .demo-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Transitions & Animations 🎭</h1>
+
+    <h2>Transitions (Hover drüber!)</h2>
+    <div class="transition-box">Hover über mich!</div>
+    <div class="transition-box slow">Langsam (2s)</div>
+    <div class="transition-box fast">Schnell (0.1s)</div>
+
+    <h2>Animations (automatisch)</h2>
+    <div class="demo-container">
+        <div class="animation-box">Bounce</div>
+        <div class="rotate">Spin</div>
+        <div class="fehler-box">Fehler!</div>
+        <div class="meine-animation">Deine Animation</div>
+    </div>
+
+    <h2>Regenbogen 🌈</h2>
+    <div class="rainbow"></div>
+
+    <div style="margin-top: 50px; padding: 20px; background-color: #f0f0f0; border-radius: 5px;">
+        <h3>💡 Unterschied Transition vs Animation</h3>
+        <ul>
+            <li><strong>Transition:</strong> Braucht einen Trigger (z.B. :hover), läuft von A nach B</li>
+            <li><strong>Animation:</strong> Läuft automatisch, kann komplex sein mit @keyframes</li>
+        </ul>
+        
+        <h4>Transition Properties:</h4>
+        <code>transition: property duration timing-function delay;</code>
+        
+        <h4>Animation Properties:</h4>
+        <code>animation: name duration timing-function delay iteration-count direction;</code>
+    </div>
+
+    <!-- QUIZ: Was braucht eine Transition um zu starten?
+         a) Nichts, läuft automatisch
+         b) Einen Trigger wie :hover
+         c) JavaScript
+         Antwort: b) -->
+</body>
+</html>

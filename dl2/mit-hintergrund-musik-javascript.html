@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="de">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            #playButton {
+                padding: 15px 30px;
+                font-size: 18px;
+                cursor: pointer;
+                background-color: #4CAF50;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                margin: 20px;
+            }
+
+            #playButton:hover {
+                background-color: #45a049;
+            }
+        </style>
+    </head>
+
+    <body>
+        <!-- https://pixabay.com/music/search/christmas/-->
+
+        <button id="playButton">🎵 Musik abspielen</button>
+
+        <audio id="mymusic" loop>
+            <source src="winter.mp3" type="audio/mpeg">
+        </audio>
+
+        <script>
+            const audio = document.getElementById('mymusic');
+            const button = document.getElementById('playButton');
+
+            button.addEventListener('click', () => {
+                if (audio.paused) {
+                    audio.play();
+                    button.textContent = '⏸️ Musik pausieren';
+                } else {
+                    audio.pause();
+                    button.textContent = '▶️ Musik abspielen';
+                }
+            });
+        </script>
+
+    </body>
+
+</html>

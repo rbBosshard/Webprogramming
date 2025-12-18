@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="de">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Flexbox - Moderne Layouts</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                padding: 20px;
+                max-width: 1000px;
+                margin: 0 auto;
+            }
+
+            .container {
+                display: flex;
+                background-color: #e0e0e0;
+                padding: 10px;
+                margin-bottom: 30px;
+                gap: 10px;
+            }
+
+            .box {
+                background-color: #4CAF50;
+                color: white;
+                padding: 20px;
+                text-align: center;
+                min-width: 80px;
+            }
+
+            /* Horizontal zentriert */
+            .center {
+                justify-content: center;
+            }
+
+            /* Zwischen Elementen gleichmäßiger Abstand */
+            .space-between {
+                justify-content: space-between;
+            }
+
+            /* Vertikal gestapelt statt horizontal */
+            .column {
+                flex-direction: column;
+            }
+
+            /* AUFGABE: Erstelle einen Flex-Container der:
+           - alle Items am Ende ausrichtet (justify-content: flex-end)
+           - Experimentiere dann mit: flex-start, center, space-around */
+            .mein-container {
+                display: flex;
+                background-color: #ffebee;
+                padding: 10px;
+                gap: 10px;
+                /* Dein Code hier */
+            }
+        </style>
+    </head>
+
+    <body>
+        <h1>Flexbox - Layout leicht gemacht!</h1>
+
+        <h2>Standard (flex-start)</h2>
+        <div class="container">
+            <div class="box">1</div>
+            <div class="box">2</div>
+            <div class="box">3</div>
+        </div>
+
+        <h2>Zentriert</h2>
+        <div class="container center">
+            <div class="box">1</div>
+            <div class="box">2</div>
+            <div class="box">3</div>
+        </div>
+
+        <h2>Space Between</h2>
+        <div class="container space-between">
+            <div class="box">1</div>
+            <div class="box">2</div>
+            <div class="box">3</div>
+        </div>
+
+        <h2>Spalten-Layout</h2>
+        <div class="container column">
+            <div class="box">1</div>
+            <div class="box">2</div>
+            <div class="box">3</div>
+        </div>
+
+        <h2>Dein Experiment</h2>
+        <div class="mein-container">
+            <div class="box">A</div>
+            <div class="box">B</div>
+            <div class="box">C</div>
+        </div>
+
+    </body>
+
+</html>

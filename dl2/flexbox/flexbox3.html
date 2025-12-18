@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="de">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Flexbox Demo</title>
+        <style>
+            body {
+                margin: 0;
+                padding: 20px;
+                font-family: Arial, sans-serif;
+                background-color: #f5f5f5;
+            }
+
+            h1 {
+                text-align: center;
+                color: #333;
+            }
+
+            .info-box {
+                background: #fff3cd;
+                border: 2px solid #ffc107;
+                padding: 10px 20px;
+                border-radius: 4px;
+                margin-bottom: 60px;
+            }
+
+            code {
+                background: #e9ecef;
+                padding: 2px 6px;
+                border-radius: 3px;
+                font-family: monospace;
+                font-size: 1.4em;
+            }
+
+            /* Beispiel 3: Vertikale Ausrichtung */
+            .demo3 {
+                display: flex;
+                flex-direction: column;
+                /* Vertikal stapeln */
+                gap: 15px;
+                max-width: 400px;
+                margin: 0 auto 40px;
+            }
+
+            .item {
+                background: white;
+                padding: 10px;
+                border-radius: 8px;
+                box-shadow: 0 2px 5px rgba(214, 26, 26, 0.1);
+            }
+        </style>
+    </head>
+
+    <body>
+        <h1> Flexbox Layouts </h1>
+
+        <div class="info-box">
+            <h2>Was ist Flexbox?</h2>
+            <p>Flexbox ist ein modernes CSS-Layout-Modell, das es einfach macht, Elemente in einer Reihe oder Spalte
+                anzuordnen.</p>
+            <p><strong>Hauptkonzept:</strong> <code>display: flex</code> auf dem Container aktiviert Flexbox für alle
+                direkten Kinder.</p>
+        </div>
+
+        <h2>Beispiel 3: Vertikale Liste</h2>
+        <div class="demo3">
+            <div class="item">
+                <h4>Schritt 1</h4>
+                <p>Baum aufstellen 🎄</p>
+            </div>
+            <div class="item">
+                <h4>Schritt 2</h4>
+                <p>Kugeln aufhängen 🔴</p>
+            </div>
+            <div class="item">
+                <h4>Schritt 3</h4>
+                <p>Lichter anbringen ✨</p>
+            </div>
+        </div>
+
+        <div class="info-box">
+            <p><strong>Vertikale Ausrichtung:</strong></p>
+            <ul>
+                <li><code>flex-direction: column</code> - Vertikal stapeln statt horizontal</li>
+            </ul>
+        </div>
+
+    </body>
+
+</html>

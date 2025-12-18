@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="de">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Transitions Demo</title>
+        <style>
+            body {
+                margin: 0;
+                padding: 10px;
+                font-family: Arial, sans-serif;
+            }
+
+            .container {
+                max-width: 1200px;
+                margin: 0 auto;
+            }
+
+            .demo-section {
+                background: white;
+                padding: 20px;
+                border-radius: 15px;
+                margin-bottom: 30px;
+                box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+            }
+
+
+            .info-box {
+                background: #fff3cd;
+                border-left: 5px solid #ffc107;
+                padding: 15px;
+                margin: 20px 0;
+                border-radius: 5px;
+            }
+
+            code {
+                background: #f8f9fa;
+                padding: 2px 6px;
+                border-radius: 3px;
+                font-family: monospace;
+                color: #e83e8c;
+                font-size: 1.4em;
+
+            }
+
+            /* Beispiel 3: Karten-Hover-Effekt */
+            .card-grid {
+                display: flex;
+                gap: 20px;
+                flex-wrap: wrap;
+            }
+
+            .hover-card {
+                flex: 1 1 200px;
+                background: white;
+                border: 2px solid #ddd;
+                border-radius: 10px;
+                padding: 30px;
+                text-align: center;
+                cursor: pointer;
+                transition: all 0.4s ease;
+            }
+
+            .hover-card:hover {
+                transform: translateY(-10px);
+                /* 10px nach oben */
+                border-color: #3498db;
+                box-shadow: 0 10px 30px rgba(52, 152, 219, 0.3);
+            }
+
+            .hover-card .emoji {
+                font-size: 3em;
+                transition: transform 0.3s ease;
+            }
+
+            .hover-card:hover .emoji {
+                transform: rotate(20deg) scale(1.2);
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="container">
+            <h1>✨ CSS Transitions - Hover-Effekte ✨</h1>
+
+            <div class="demo-section">
+                <h2>🎯 Was sind Transitions?</h2>
+                <p>Transitions erlauben sanfte Übergänge zwischen CSS-Zuständen, z.B. beim Hovern über ein Element.</p>
+                <div class="info-box">
+                    <strong>Grundsyntax:</strong><br>
+                    <code>transition: eigenschaft dauer timing-funktion;</code><br>
+                    <code>transition: all 0.3s ease;</code>
+                </div>
+            </div>
+
+            <div class="demo-section">
+                <h2>Beispiel 3: Karten mit Hover</h2>
+                <div class="card-grid">
+                    <div class="hover-card">
+                        <div class="emoji">🎄</div>
+                        <h3>Tannenbaum</h3>
+                        <p>Hover mich!</p>
+                    </div>
+                    <div class="hover-card">
+                        <div class="emoji">🎁</div>
+                        <h3>Geschenk</h3>
+                        <p>Hover mich!</p>
+                    </div>
+                    <div class="hover-card">
+                        <div class="emoji">⛄</div>
+                        <h3>Schneemann</h3>
+                        <p>Hover mich!</p>
+                    </div>
+                </div>
+                <div class="info-box">
+                    <strong>Effekte:</strong><br>
+                    • <code>transform: translateY(-10px)</code> – Karte hebt sich<br>
+                    • <code>transform: rotate(20deg)</code> – Emoji dreht sich<br>
+                    • Schatten und Farbe ändern sich
+                </div>
+            </div>
+
+
+        </div>
+    </body>
+
+</html>

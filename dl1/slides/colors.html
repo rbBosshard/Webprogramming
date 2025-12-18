@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="de">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                padding: 20px;
+            }
+
+            .demo-box {
+                border: 1px solid #ccc;
+                padding: 15px;
+                margin: 10px 0;
+                background-color: #f9f9f9;
+            }
+
+            .farbig-name {
+                color: red;
+            }
+
+            .farbig-hex {
+                color: #ff9100;
+            }
+
+            .farbig-rgb {
+                color: rgb(255, 0, 0);
+            }
+
+            .farbig-rgba {
+                background-color: rgba(255, 0, 0, 0.5);
+                padding: 5px;
+            }
+
+            .rgba-demo {
+                display: flex;
+                gap: 10px;
+                margin-top: 10px;
+            }
+
+            .rgba-box {
+                width: 80px;
+                height: 80px;
+                border: 1px solid #333;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 10px;
+            }
+
+            .alpha-0 {
+                background-color: rgba(255, 0, 0, 0);
+            }
+
+            .alpha-25 {
+                background-color: rgba(255, 0, 0, 0.25);
+            }
+
+            .alpha-50 {
+                background-color: rgba(255, 0, 0, 0.5);
+            }
+
+            .alpha-75 {
+                background-color: rgba(255, 0, 0, 0.75);
+            }
+
+            .alpha-100 {
+                background-color: rgba(255, 0, 0, 1);
+            }
+        </style>
+    </head>
+
+    <body>
+        <h1>Farben in CSS</h1>
+
+        <div class="demo-box">
+            <p class="farbig-name">Dieser Text ist mit Farbnamen definiert.</p>
+        </div>
+
+        <div class="demo-box">
+            <p class="farbig-hex">Dieser Text ist mit Hexadezimalwert definiert.</p>
+        </div>
+
+        <div class="demo-box">
+            <p class="farbig-rgb">Dieser Text ist mit RGB-Werten definiert (Rot: 0-255, Grün: 0-255, Blau: 0-255).
+            </p>
+        </div>
+
+        <div class="demo-box">
+            <p>Der Alpha-Wert steuert die Transparenz von 0 (vollständig transparent) bis 1 (vollständig deckend):</p>
+            <div class="rgba-demo">
+                <div class="rgba-box alpha-0">Alpha 0</div>
+                <div class="rgba-box alpha-25">Alpha 0.25</div>
+                <div class="rgba-box alpha-50">Alpha 0.5</div>
+                <div class="rgba-box alpha-75">Alpha 0.75</div>
+                <div class="rgba-box alpha-100">Alpha 1</div>
+            </div>
+        </div>
+    </body>
+
+</html>
