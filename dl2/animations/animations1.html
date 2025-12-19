@@ -77,21 +77,34 @@
             /* Gemeinsame Eigenschaften für alle Schneeflocken */
             .snowflake {
                 position: absolute;
-                top: -10px;
                 color: white;
                 font-size: 1.5em;
-                animation: fall linear infinite;
+                animation: fallend linear infinite;
+            }
+
+            .snowflake:nth-child(1) {
+                left: 20%;
+                animation-duration: 3s;
+                animation-delay: 0.5s;
+            }
+
+            .snowflake:nth-child(2) {
+                left: 40%;
+                animation-duration: 5s;
+                animation-delay: 1.5s;
             }
 
 
-            /* Animation definieren */
-            @keyframes fall {
+
+            @keyframes fallend {
                 0% {
-                    top: -10px;
+                    top: 0px;
+                    opacity: 1;
                 }
 
                 100% {
                     top: 310px;
+                    opacity: 0;
                 }
             }
         </style>
@@ -100,15 +113,12 @@
     <body>
         <div class="container">
             <h1>🎄 CSS Animations mit @keyframes 🎄</h1>
-
             <div class="demo-section">
                 <h2>Beispiel 1: Fallender Schnee</h2>
                 <div class="snow-container">
                     <div class="snowflake">❄</div>
-                </div>
-                <div class="info-box">
-                    <strong>Konzept:</strong> Von oben (-10%) nach unten (110%) bewegen<br>
-                    <code>animation-delay</code> für zeitversetzte Schneeflocke
+                    <div class="snowflake">❄</div>
+
                 </div>
             </div>
         </div>
