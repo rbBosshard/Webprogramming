@@ -74,6 +74,7 @@
                 overflow: hidden;
             }
 
+            /* Gemeinsame Eigenschaften für alle Schneeflocken */
             .snowflake {
                 position: absolute;
                 top: -10px;
@@ -81,6 +82,7 @@
                 font-size: 1.5em;
                 animation: fall linear infinite;
             }
+
 
             /* Animation definieren */
             @keyframes fall {
@@ -91,12 +93,6 @@
                 100% {
                     top: 100%;
                 }
-            }
-
-            .snowflake {
-                left: 20%;
-                animation-duration: 3s;
-                animation-delay: 0s;
             }
         </style>
     </head>
