@@ -1,0 +1,23 @@
+#meinElement {
+    color: green
+}
+
+.meinElement {
+    color: blue;
+}
+
+.container {
+    padding: 5px;
+    border: 1px solid #ccc;
+}
+
+.wichtig {
+    font-weight: bold;
+}
+
+.karte {
+    background-color: #f0f0f0;
+    margin: 15px 0;
+    padding: 20px;
+    border-radius: 5px;
+}
